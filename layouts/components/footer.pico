@@ -1,0 +1,8 @@
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div><a class="brand footer-brand" href="/">plenti<span class="brand-dot">.</span></a><p>A smaller way to make<br />a website.</p></div>
+    <div><p class="footer-label">Project</p><a href="/docs/">Documentation</a><a href="/download/">Download</a><a href="/about/">About</a></div>
+    <div><p class="footer-label">Elsewhere</p><a href="https://github.com/plentico/plenti">GitHub ↗</a><a href="https://github.com/plentico/plenti/releases">Releases ↗</a><a href="https://github.com/sponsors/plentico">Sponsor ↗</a></div>
+    <div class="footer-note"><p>Free and open source.<br />Built with Plenti, naturally.</p><span>© Plentico</span></div>
+  </div>
+</footer>

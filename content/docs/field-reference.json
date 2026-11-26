@@ -1,0 +1,9 @@
+{
+  "slug": "field-reference",
+  "title": "Field reference",
+  "group": "CMS",
+  "order": 43,
+  "intro": "Configure rich text, dates, references, media, groups, and reusable components.",
+  "description": "Configure rich text, dates, references, media, groups, and reusable components.",
+  "body": "<h2>Choices</h2><p><code>select</code> and <code>radio</code> store one string; <code>checkbox</code> stores an array. Define <code>options.choices</code> and optionally a draft default.</p><h2>Rich text</h2><p><code>rich_text</code> stores HTML. Set <code>toolbar</code> to <code>all</code> or an array containing <code>bold</code>, <code>italic</code>, <code>link</code>, <code>heading2</code>, and <code>bullets</code>.</p><h2>Dates and times</h2><p>Use ISO-compatible values. Dynamic defaults accept <code>today</code> or <code>now</code>, with offsets such as <code>today+7</code> and <code>today-1</code>.</p><h2>References</h2><pre><code>\"related_posts\": &amp;#123;\n  \"type\": \"references\",\n  \"options\": &amp;#123;\n    \"types\": [\"blog\"],\n    \"search\": [\"fields.title\", \"path\"],\n    \"result\": \"path\"\n  &amp;#125;\n&amp;#125;</code></pre><p><code>reference</code> stores one result and <code>references</code> stores an array. <code>result</code> can be <code>path</code>, a dot-separated property, or <code>*</code> for the complete node.</p><h2>Groups and arrays</h2><p>Objects and structured arrays are collapsible. Set <code>&amp;#123; \"expand\": true &amp;#125;</code> in options to start them open. An explicit group can also have a custom label.</p><h2>Components</h2><p>A <code>component</code> field selects directories under <code>content/_components/</code>. Its <code>allowed</code> option lists permitted components; each component provides its own defaults and field types.</p>"
+}

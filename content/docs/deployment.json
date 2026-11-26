@@ -1,0 +1,9 @@
+{
+  "slug": "deployment",
+  "title": "Deployment",
+  "group": "Build & deploy",
+  "order": 51,
+  "intro": "Publish the output on any static host and automate builds with CI.",
+  "description": "Publish the output on any static host and automate builds with CI.",
+  "body": "<p>A Plenti build is plain static output. Upload <code>public/</code> to Netlify, Cloudflare Pages, GitHub Pages, GitLab Pages, an object store, or a conventional web server.</p><h2>CI checklist</h2><ul><li>Check out the source repository.</li><li>Provide the Plenti v0.8.6 binary, directly or through its Docker image.</li><li>Run <code>plenti build</code>; no npm install or frontend compilation is needed.</li><li>Publish the configured output directory.</li><li>Pin a release rather than tracking latest for reproducible production builds.</li></ul><h2>Custom domains and subpaths</h2><p>Include host-specific files such as <code>CNAME</code> in <code>static/</code>. If a site is served from a subdirectory, configure <code>baseurl</code> and verify asset and content links in the built HTML.</p><h2>After deployment</h2><p>Test page routes, direct URL loads, the 404 page, media, hydration, and the CMS publishing workflow.</p>"
+}

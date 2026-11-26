@@ -1,0 +1,9 @@
+{
+  "slug": "project-structure",
+  "title": "Project structure",
+  "group": "Getting started",
+  "order": 4,
+  "intro": "A guide to the folders and files that make up a Plenti site.",
+  "description": "Understand content, layouts, static assets, media, configuration, and generated output.",
+  "body": "<p>A Plenti project separates editable content, presentation templates, and public assets. There is no package manifest or application bundle to maintain.</p><h2>Content</h2><p>The <code>content/</code> directory contains JSON files. Each folder becomes a content type, while <code>_index.json</code> provides an aggregate page. Defaults and field types configure the editing experience.</p><h2>Layouts</h2><p>The <code>layouts/</code> directory contains Pico templates. <code>global/html.pico</code> is the base layout, <code>content/</code> maps content types to page templates, and <code>components/</code> holds reusable imports.</p><h2>Static files and media</h2><p>Files in <code>static/</code> are copied directly to the build root. Files in <code>media/</code> are managed by the CMS media library and are also copied into the generated site.</p><h2>Configuration and output</h2><p><code>plenti.json</code> defines the build directory, routes, site variables, local server, and CMS provider. The <code>public/</code> directory is disposable generated output; do not edit it directly.</p>"
+}

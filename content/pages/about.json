@@ -1,11 +1,8 @@
 {
-	"title": "About Plenti",
-	"description": [
-		"Plenti is a minimalist <a href='https://jamstack.org/' target='blank' rel='noopener noreferrer'>JAMstack</a> framework that's flexible and easy to use.",
-		"We've cut out as many dependencies as possible so you can focus on being productive instead of wrestling with a complicated toolchain.",
-		"The <a href='https://svelte.dev/' target='blank' rel='noopener noreferrer'>Svelte</a> frontend <em>cuts weight</em> so users get a snappy experience, even with bad internet connections or underpowered devices.",
-		"The <a href='https://golang.org/' target='blank' rel='noopener noreferrer'>Go</a> backend <em>cuts wait</em> so apps build faster allowing devs to get more done and editors to get realtime feedback on content changes.",
-		"Thanks for taking a look!"
-	],
-	"author": "Jim Fisk"
+  "slug": "about",
+  "title": "A smaller, friendlier web.",
+  "eyebrow": "About the project",
+  "intro": "Plenti is an independent, open source website generator made for developers and the people who edit their sites.",
+  "description": "Learn why Plenti exists and how to support the open source project.",
+  "body": "<p class='large-copy'>We think making a website should feel like making a website\u2014not assembling a supply chain.</p><p>Plenti combines a build-time rendering engine written in Go, a compact Pico template language, browser reactivity through Pattr, and a Git-backed content editor. Those pieces are designed to work together without asking you to install a separate stack for each one.</p><h2>Open by default</h2><p>The project is free to use and its source is available on GitHub. Your content is readable JSON, your output is portable static files, and your site is never tied to a required hosting provider.</p><h2>Built for both sides of the handoff</h2><p>Developers get a small project structure and direct access to their templates. Editors get fields, media, previews, and publishing tools in the browser. Git remains the shared source of truth.</p><h2>Help Plenti grow</h2><p>You can contribute code, report an issue, improve these docs, or sponsor ongoing development. Thoughtful feedback and real-world projects are just as valuable as pull requests.</p><div class='about-links'><a href='https://github.com/plentico/plenti'>Contribute on GitHub \u2197</a><a href='https://github.com/sponsors/plentico'>Sponsor the project \u2197</a></div>"
 }

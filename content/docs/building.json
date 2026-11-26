@@ -1,0 +1,9 @@
+{
+  "slug": "building",
+  "title": "Production builds",
+  "group": "Build & deploy",
+  "order": 50,
+  "intro": "Generate portable static output and choose the right build options.",
+  "description": "Generate portable static output and choose the right build options.",
+  "body": "<p>Run the production build from the project root:</p><pre><code>plenti build</code></pre><p>The default output is <code>public/</code>. It contains rendered HTML, static and media assets, and the small runtime resources required for hydration.</p><h2>Useful options</h2><table><tr><th>Flag</th><th>Purpose</th></tr><tr><td><code>--output dist</code></td><td>Change the output directory.</td></tr><tr><td><code>--config file.json</code></td><td>Use an alternate configuration.</td></tr><tr><td><code>--verbose</code></td><td>Show build log messages.</td></tr><tr><td><code>--profile</code></td><td>Display build timing statistics.</td></tr></table><p>Minification defaults to true. Deploy only the generated output directory, not the entire source repository.</p><h2>Preview a production build</h2><p>Use <code>plenti serve --local=false</code> to emulate remote server behavior while testing locally.</p>"
+}

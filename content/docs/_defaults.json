@@ -1,6 +1,9 @@
 {
-	"title": "Doc Title",
-	"group": "Deployment",
-	"order": 5.01,
-	"body": ""
+  "slug": "",
+  "title": "",
+  "group": "Getting started",
+  "order": 99,
+  "intro": "",
+  "description": "",
+  "body": ""
 }

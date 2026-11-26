@@ -1,0 +1,9 @@
+{
+  "slug": "configuration",
+  "title": "Site configuration",
+  "group": "Routing & configuration",
+  "order": 32,
+  "intro": "Configure the base layout, output directory, site values, routes, and CMS.",
+  "description": "Configure the base layout, output directory, site values, routes, and CMS.",
+  "body": "<p><code>plenti.json</code> is the site's configuration file. A typical project starts with:</p><pre><code>&amp;#123;\n  \"baseurl\": \"/\",\n  \"build\": \"public\",\n  \"base_layout\": \"global/html.pico\",\n  \"routes\": &amp;#123;&amp;#125;,\n  \"sitevars\": &amp;#123;&amp;#125;,\n  \"local\": &amp;#123; \"port\": 3000 &amp;#125;,\n  \"cms\": &amp;#123; \"provider\": \"local\" &amp;#125;\n&amp;#125;</code></pre><h2>Base layout</h2><p><code>base_layout</code> points inside <code>layouts/</code> and defaults to <code>global/html.pico</code>. It wraps every content type.</p><h2>Custom site values</h2><p>Values under <code>sitevars</code> are available as <code>env.sitevars</code>. Use them for shared names, URLs, and other sitewide settings.</p><h2>Alternate config and output</h2><pre><code>plenti build --config plenti.production.json --output dist</code></pre><p>The <code>local.port</code> setting controls the development server; override it for one run with <code>plenti serve --port 4000</code>.</p>"
+}

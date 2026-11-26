@@ -1,0 +1,60 @@
+---
+prop content;
+prop env;
+---
+<section class="hero shell">
+  <div class="hero-copy">
+    <p class="eyebrow"><span></span> The thoughtfully simple site generator</p>
+    <h1>Websites,<br />minus the <em>weight.</em></h1>
+    <p class="hero-intro">A fast static site generator with an integrated Git CMS. Just HTML-minded templates, structured content, and one little binary.</p>
+    <div class="hero-actions"><a class="button button-primary" href="/docs/quick-start/">Start building <span>→</span></a><a class="text-link" href="https://github.com/plentico/plenti">View on GitHub ↗</a></div>
+    <div class="install-command"><span>$</span><code>brew install plentico/homebrew-plenti/plenti</code><span class="command-os">macOS</span></div>
+  </div>
+  <div class="hero-art" aria-label="A Plenti Pico template">
+    <div class="art-note note-one">No runtime required <span>↗</span></div>
+    <div class="art-note note-two">Fast by default <span>✦</span></div>
+    <div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div>
+    <div class="code-window">
+      <div class="window-bar"><span class="window-dot"></span><span>layouts/content/_index.pico</span><span>•••</span></div>
+      <pre><span class="code-muted">&#45;&#45;&#45;</span>
+<span class="code-purple">prop</span> content;
+<span class="code-muted">&#45;&#45;&#45;</span>
+
+<span class="code-blue">&lt;main&gt;</span>
+  <span class="code-blue">&lt;h1&gt;</span>&amp;#123;content.fields.title&amp;#125;<span class="code-blue">&lt;/h1&gt;</span>
+  <span class="code-blue">&lt;div&gt;</span>&amp;#123;content.fields.body | html&amp;#125;<span class="code-blue">&lt;/div&gt;</span>
+<span class="code-blue">&lt;/main&gt;</span>
+
+<span class="code-blue">&lt;style&gt;</span>
+  h1 &amp;#123; color: <span class="code-orange">tomato</span>; &amp;#125;
+<span class="code-blue">&lt;/style&gt;</span></pre>
+      <div class="code-result"><span class="result-pulse"></span> Rendered. Ready. Really quick.</div>
+    </div>
+    <svg class="art-spark" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 2v56M2 30h56M10 10l40 40M50 10 10 50" stroke="currentColor" stroke-width="2"/></svg>
+  </div>
+</section>
+<section class="proof-strip"><div class="shell proof-inner"><span>ONE BINARY</span><i>✳</i><span>ZERO NODE_MODULES</span><i>✳</i><span>STATIC OUTPUT</span><i>✳</i><span>CMS INCLUDED</span></div></section>
+<section class="shell section philosophy">
+<section class="workflow-section"><div class="shell section">
+  <div class="workflow-intro"><div><p class="eyebrow light">A refreshingly short workflow</p><h2>From empty folder<br />to <em>online.</em></h2></div><p>Three commands. One new site.<br />A whole lot of possibility.</p></div>
+  <div class="terminal"><div class="terminal-top"><span>your-next-site — zsh</span><span>● &nbsp; ● &nbsp; ●</span></div><div class="terminal-line"><span class="prompt">~ $</span><code>plenti new site my-site</code><span class="terminal-comment"># Make something new</span></div><div class="terminal-line"><span class="prompt">~ $</span><code>cd my-site</code></div><div class="terminal-line"><span class="prompt">~/my-site $</span><code>plenti serve</code><span class="terminal-comment"># Watch it come to life</span></div><div class="terminal-success"><span>✓</span> Your site is growing at <strong>localhost:3000</strong><span class="terminal-cursor"></span></div></div>
+  <div class="workflow-links"><a href="/docs/installation/">Install Plenti →</a><a href="/docs/quick-start/">Read the quick start →</a></div>
+</div></section>
+<section class="shell section content-story">
+  <div class="story-visual"><div class="json-card"><div class="json-card-top"><span>content/pages/hello.json</span><span>JSON</span></div><pre>&amp;#123;
+  <span class="json-key">"title"</span>: <span class="json-string">"Hello, world."</span>,
+  <span class="json-key">"body"</span>: <span class="json-string">"This is just content."</span>,
+  <span class="json-key">"published"</span>: <span class="json-value">true</span>
+&amp;#125;</pre></div><div class="json-caption"><span>↳</span> Human-readable. Git-friendly. Yours.</div></div>
+  <div class="story-copy"><p class="eyebrow">Content without the ceremony</p><h2>Your content is<br /><em>just content.</em></h2><p>Structure it however your project needs. Plenti turns simple JSON into typed editing fields, template data, and routed pages—without hiding it behind a service.</p><ul class="check-list"><li>Automatic content types and routing</li><li>Flexible fields, references, and components</li><li>Live local editing and Git-backed publishing</li></ul><a class="text-link" href="/docs/content/">How content works →</a></div>
+</section>
+<section class="shell closing"><p class="eyebrow">Open source. Open possibilities.</p><h2>Make something<br /><em>good.</em></h2><p>Plenti is free to use, free to change, and built for the web.</p><div class="hero-actions"><a class="button button-primary" href="/download/">Download Plenti <span>↓</span></a><a class="text-link" href="https://github.com/sponsors/plentico">Support the project ↗</a></div></section>
+
+  <div class="section-heading"><p class="eyebrow">Less machinery. More making.</p><h2>Everything you need.<br /><em>Nothing you don't.</em></h2></div>
+  <p class="section-lede">Plenti keeps the distance between an idea and a finished website refreshingly short. No plugin maze, no bundler config, no database to babysit.</p>
+  <div class="feature-grid">
+    <article class="feature-card"><span class="feature-number">01</span><div class="feature-icon">⌁</div><h3>Quick, not complicated</h3><p>A pure Go build engine turns your content and Pico templates into plain HTML, CSS, and JavaScript. No Go or Node installation needed.</p><a href="/docs/pico-templates/">Meet Pico →</a></article>
+    <article class="feature-card featured"><span class="feature-number">02</span><div class="feature-icon">✎</div><h3>Editing, built in</h3><p>A browser-based CMS lives right inside your site. Editors get a friendly interface; your content stays portable JSON in Git.</p><a href="/docs/cms/">Explore the CMS →</a></article>
+    <article class="feature-card"><span class="feature-number">03</span><div class="feature-icon">↗</div><h3>Yours to take anywhere</h3><p>Deploy static files to any host. No required cloud service, no vendor lock-in, and no server-side application to maintain.</p><a href="/docs/deployment/">See deployment →</a></article>
+  </div>
+</section>

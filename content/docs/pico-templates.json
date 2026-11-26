@@ -1,0 +1,9 @@
+{
+  "slug": "pico-templates",
+  "title": "Pico templates",
+  "group": "Templating",
+  "order": 20,
+  "intro": "Render HTML with JavaScript expressions, conditions, loops, filters, and scoped styles.",
+  "description": "Render HTML with JavaScript expressions, conditions, loops, filters, and scoped styles.",
+  "body": "<p>Pico templates use a frontmatter block for props and JavaScript values. Expressions in HTML are wrapped in single braces.</p><pre><code>&amp;#45;&amp;#45;&amp;#45;\nprop content;\nlet title = content.fields.title;\n&amp;#45;&amp;#45;&amp;#45;\n&lt;article&gt;\n  &lt;h1&gt;&amp;#123;title&amp;#125;&lt;/h1&gt;\n  &amp;#123;if content.fields.body&amp;#125;\n    &lt;div&gt;&amp;#123;content.fields.body | html&amp;#125;&lt;/div&gt;\n  &amp;#123;/if&amp;#125;\n&lt;/article&gt;</code></pre><h2>Conditions</h2><pre><code>&amp;#123;if content.fields.featured&amp;#125;\n  &lt;span&gt;Featured&lt;/span&gt;\n&amp;#123;:else&amp;#125;\n  &lt;span&gt;Standard&lt;/span&gt;\n&amp;#123;/if&amp;#125;</code></pre><h2>Loops</h2><pre><code>&amp;#123;for let item in content.fields.items&amp;#125;\n  &lt;p&gt;&amp;#123;item.title&amp;#125;&lt;/p&gt;\n&amp;#123;/for&amp;#125;</code></pre><h2>Styles</h2><p>A <code>&lt;style&gt;</code> block in a template is scoped to that component. Put shared design tokens and global typography in <code>static/global.css</code> and link it from the head layout.</p><h2>Reactivity</h2><p>Plenti server-renders every page. Pattr hydrates Pico expressions in the browser, so interactive values can update without a separate client-side application build.</p>"
+}

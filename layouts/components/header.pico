@@ -1,0 +1,27 @@
+---
+prop content;
+prop env;
+prop user;
+---
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="/" aria-label="Plenti home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 35 11.5v17L20 37 5 28.5v-17Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m12 15 8-4.5 8 4.5-8 4.5Zm0 0v10l8 4.5 8-4.5V15M20 19.5v10" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <span>plenti</span><span class="version">v{env.sitevars.version}</span>
+    </a>
+    <details class="nav-toggle">
+      <summary aria-label="Toggle navigation"><span></span><span></span></summary>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="/docs/">Docs</a><a href="/download/">Download</a><a href="/about/">About</a><a href="{env.sitevars.github}">GitHub ↗</a>
+        {if !user.loggedIn}<button class="login-link" onclick="{user.login()}">Editor login</button>{/if}
+      </nav>
+    </details>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="{content.type === 'docs' ? 'active' : ''}" href="/docs/">Docs</a>
+      <a class="{content.path === '/download' ? 'active' : ''}" href="/download/">Download</a>
+      <a class="{content.path === '/about' ? 'active' : ''}" href="/about/">About</a>
+      <a class="github-link" href="{env.sitevars.github}" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+      {if !user.loggedIn}<button class="login-link" onclick="{user.login()}">Editor login</button>{/if}
+    </nav>
+  </div>
+</header>

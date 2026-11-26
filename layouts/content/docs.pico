@@ -1,0 +1,37 @@
+---
+prop content;
+prop allContent;
+let docs = allContent.filter(node => node.type === "docs").sort((a, b) => a.fields.order - b.fields.order);
+let groups = ["Getting started", "Content", "Templating", "Routing & configuration", "CMS", "Build & deploy"];
+let currentIndex = docs.findIndex(node => node.path === content.path);
+let previous = currentIndex > 0 ? docs[currentIndex - 1] : { fields: { title: "" } };
+let next = currentIndex < docs.length - 1 ? docs[currentIndex + 1] : { fields: { title: "" } };
+---
+<div class="docs-layout shell">
+  <aside class="docs-sidebar">
+    <a class="docs-home" href="/docs/"><span>Plenti docs</span><small>v0.8.6</small></a>
+    <details class="docs-mobile-menu"><summary>Browse documentation <span>↓</span></summary><div class="docs-mobile-links">{for let doc in docs}<a href="{doc.path}/">{doc.fields.title}</a>{/for}</div></details>
+    <nav class="docs-nav" aria-label="Documentation">
+      {for let group in groups}
+        <div class="docs-group"><p>{group}</p>
+        {for let doc in docs}
+          {if doc.fields.group === group}<a class="{doc.path === content.path ? 'current' : ''}" href="{doc.path}/">{doc.fields.title}</a>{/if}
+        {/for}</div>
+      {/for}
+    </nav>
+    <a class="sidebar-github" href="https://github.com/plentico/plenti">Project on GitHub ↗</a>
+  </aside>
+  <article class="docs-article">
+    <div class="docs-breadcrumb"><a href="/docs/">Docs</a><span>/</span><span>{content.fields.group}</span></div>
+    <h1>{content.fields.title}</h1>
+    <p class="docs-intro">{content.fields.intro}</p>
+    <div class="prose">{content.fields.body | html}</div>
+    <nav class="docs-pagination" aria-label="Documentation pages">
+      {if previous.path}<a class="doc-previous" href="{previous.path}/"><small>← Previous</small><span>{previous.fields.title}</span></a>{/if}
+      {if !previous.path}<span></span>{/if}
+      {if next.path}<a class="doc-next" href="{next.path}/"><small>Next →</small><span>{next.fields.title}</span></a>{/if}
+    </nav>
+    <p class="docs-edit">See something out of date? <a href="https://github.com/plentico/plenti.co/edit/pico/content/{content.filepath}">Edit this page on GitHub ↗</a></p>
+  </article>
+  <aside class="docs-aside"><p>ON THIS PAGE</p><span>Use the headings to explore this guide.</span><a href="#main-content">Back to top ↑</a></aside>
+</div>

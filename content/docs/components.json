@@ -1,0 +1,9 @@
+{
+  "slug": "components",
+  "title": "Components",
+  "group": "Templating",
+  "order": 21,
+  "intro": "Compose reusable Pico templates and select content layouts dynamically.",
+  "description": "Compose reusable Pico templates and select content layouts dynamically.",
+  "body": "<p>Import components in frontmatter with PascalCase names. Declare and forward props explicitly.</p><pre><code>&amp;#45;&amp;#45;&amp;#45;\nimport Card from \"../components/card.pico\";\nprop content;\n&amp;#45;&amp;#45;&amp;#45;\n&lt;Card title=&amp;#123;content.fields.title&amp;#125; /&gt;</code></pre><p>The receiving <code>card.pico</code> declares its prop:</p><pre><code>&amp;#45;&amp;#45;&amp;#45;\nprop title;\n&amp;#45;&amp;#45;&amp;#45;\n&lt;article&gt;&lt;h2&gt;&amp;#123;title&amp;#125;&lt;/h2&gt;&lt;/article&gt;</code></pre><h2>Dynamic content layouts</h2><p>The base layout normally selects a template from the current content type:</p><pre><code>&lt;'../content/&amp;#123;content.type&amp;#125;.pico' &amp;#123;content&amp;#125; &amp;#123;allContent&amp;#125; /&gt;</code></pre><p>This resolves to <code>layouts/content/pages.pico</code> for a pages node. Each receiving content layout must declare every forwarded prop it uses.</p>"
+}

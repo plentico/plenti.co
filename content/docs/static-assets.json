@@ -1,0 +1,9 @@
+{
+  "slug": "static-assets",
+  "title": "Static assets",
+  "group": "Routing & configuration",
+  "order": 33,
+  "intro": "Copy site-owned files directly into the production output.",
+  "description": "Copy site-owned files directly into the production output.",
+  "body": "<p>Files in <code>static/</code> are copied to the build root without processing. For example, <code>static/global.css</code> becomes <code>/global.css</code>.</p><p>Use this directory for stylesheets, browser scripts, favicons, fonts, <code>robots.txt</code>, and other fixed assets. Files editors upload through the CMS belong in <code>media/</code> instead.</p><h2>Cache busting</h2><p>Use the build fingerprint in a linked asset's query string:</p><pre><code>&lt;link rel=\"stylesheet\" href=\"/global.css?v=&amp;#123;env.fingerprint&amp;#125;\" /&gt;</code></pre><p>Keep URLs consistent with your configured <code>baseurl</code> when deploying below a domain subpath.</p>"
+}

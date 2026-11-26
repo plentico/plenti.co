@@ -1,0 +1,9 @@
+{
+  "slug": "quick-start",
+  "title": "Quick start",
+  "group": "Getting started",
+  "order": 3,
+  "intro": "Create, run, edit, and build a new Plenti site in a few minutes.",
+  "description": "Create, run, edit, and build a new Plenti site in a few minutes.",
+  "body": "<h2>1. Create a site</h2><pre><code>plenti new site my-site\ncd my-site</code></pre><p>The scaffold includes a homepage, a pages collection, a Pico base layout, and site configuration.</p><h2>2. Start the development server</h2><pre><code>plenti serve</code></pre><p>Open <a href=\"http://localhost:3000\">http://localhost:3000</a>. The server builds your site and watches source files for changes.</p><h2>3. Edit the homepage</h2><p>Open <code>content/_index.json</code> and change its title or body. The values are available as <code>content.fields</code> in <code>layouts/content/_index.pico</code>.</p><pre><code>&lt;h1&gt;&amp;#123;content.fields.title&amp;#125;&lt;/h1&gt;\n&lt;div&gt;&amp;#123;content.fields.body | html&amp;#125;&lt;/div&gt;</code></pre><h2>4. Add a page</h2><p>Create <code>content/pages/about.json</code>:</p><pre><code>&amp;#123;\n  \"title\": \"About\",\n  \"body\": \"&lt;p&gt;Hello from Plenti.&lt;/p&gt;\"\n&amp;#125;</code></pre><p>Add <code>layouts/content/pages.pico</code>, declare <code>prop content;</code>, and render the same fields. The page is available at <code>/about</code>.</p><h2>5. Build for production</h2><pre><code>plenti build</code></pre><p>Upload the generated <code>public/</code> directory to any static host.</p>"
+}

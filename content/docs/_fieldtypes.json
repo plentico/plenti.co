@@ -1,0 +1,9 @@
+{
+  "slug": { "type": "text", "options": { "required": true } },
+  "title": { "type": "text", "options": { "required": true } },
+  "group": { "type": "select", "options": { "choices": ["Getting started", "Content", "Templating", "Routing & configuration", "CMS", "Build & deploy"] } },
+  "order": "number",
+  "intro": { "type": "textarea" },
+  "description": { "type": "textarea" },
+  "body": { "type": "rich_text", "options": { "toolbar": "all" } }
+}

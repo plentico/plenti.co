@@ -1,0 +1,9 @@
+{
+  "slug": "content",
+  "title": "Content files",
+  "group": "Content",
+  "order": 10,
+  "intro": "Model pages as portable JSON, with metadata and routing handled by Plenti.",
+  "description": "Model pages as portable JSON, with metadata and routing handled by Plenti.",
+  "body": "<p>Every non-reserved JSON file in <code>content/</code> is a content node. Your custom values live under <code>content.fields</code> in templates.</p><pre><code>content/pages/about.json</code></pre><pre><code>&amp;#123;\n  \"title\": \"About us\",\n  \"body\": \"&lt;p&gt;Our story.&lt;/p&gt;\",\n  \"show_team\": true\n&amp;#125;</code></pre><pre><code>&amp;#45;&amp;#45;&amp;#45;\nprop content;\n&amp;#45;&amp;#45;&amp;#45;\n&lt;h1&gt;&amp;#123;content.fields.title&amp;#125;&lt;/h1&gt;\n&lt;div&gt;&amp;#123;content.fields.body | html&amp;#125;&lt;/div&gt;</code></pre><h2>Content metadata</h2><p>A node also includes <code>type</code>, <code>path</code>, <code>filepath</code>, and <code>filename</code>. Use these for links, active navigation, and debugging.</p><h2>HTML and plain text</h2><p>Pico escapes expressions by default. Use the <code>html</code> filter only for trusted rich-text content. Plain strings need no filter.</p><h2>Why JSON?</h2><p>JSON maps directly to structured CMS fields, works naturally with JavaScript expressions, and stays readable in Git diffs. Objects and arrays can represent anything from SEO settings to repeated page sections.</p>"
+}

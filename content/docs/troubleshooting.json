@@ -1,0 +1,9 @@
+{
+  "slug": "troubleshooting",
+  "title": "Troubleshooting",
+  "group": "Build & deploy",
+  "order": 100,
+  "intro": "Diagnose common template, routing, and local development problems.",
+  "description": "Solutions for common Plenti build errors, missing routes, stale assets, and CMS issues.",
+  "body": "<h2>Read the build output</h2><p>Run <code>plenti build --verbose</code> to see content discovery and rendering details. Template expression errors identify the layout and expression that needs attention.</p><h2>Check route patterns</h2><p>If a generated URL contains a literal route token, confirm that it follows the v0.8.6 syntax. Dynamic type routes use <code>:fields(slug)</code>, where <code>slug</code> is a field present on every content node.</p><h2>Escape template examples</h2><p>Pico evaluates expressions inside rich-text HTML. When documenting Pico syntax, escape braces and frontmatter fences so examples are displayed rather than executed.</p><h2>Rebuild after configuration changes</h2><p>Stop the development server, run a fresh build, and restart <code>plenti serve</code>. A hard refresh also helps when a browser has cached a fingerprinted stylesheet or script.</p><h2>Check the CMS provider</h2><p>Local editing requires the Plenti development server. Remote Git providers require their corresponding environment variables. Public production builds expose editor login only when a remote provider is configured.</p><h2>Start with a clean output directory</h2><p>The build command recreates <code>public/</code>. Keep generated output out of version control and investigate source templates rather than editing generated HTML.</p>"
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "git-providers",
+  "title": "Git-backed publishing",
+  "group": "CMS",
+  "order": 42,
+  "intro": "Connect a deployed CMS to your repository provider for persistent edits.",
+  "description": "Connect a deployed CMS to your repository provider for persistent edits.",
+  "body": "<p>Local editing writes through the development server. A deployed static site needs a Git provider configuration so the CMS can authenticate and commit content changes.</p><p>Provider setup involves repository credentials or an OAuth application and the corresponding <code>cms</code> configuration. Treat tokens and client secrets as secrets: never place private credentials in JSON shipped to the browser.</p><h2>Deployment workflow</h2><ol><li>Configure the provider and repository access.</li><li>Verify authentication on the deployed site.</li><li>Make a small content edit and inspect the resulting commit.</li><li>Let CI rebuild and publish after the commit.</li></ol><p>Keep the CMS and CI Plenti versions aligned, and test the complete edit \u2192 commit \u2192 build \u2192 deploy loop before handing a site to editors.</p><p><a href=\"https://github.com/plentico/plenti\">See the project repository \u2197</a> for current provider implementation details.</p>"
+}

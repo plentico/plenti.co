@@ -1,0 +1,9 @@
+{
+  "slug": "local-editing",
+  "title": "Local editing",
+  "group": "CMS",
+  "order": 41,
+  "intro": "Develop and edit content locally with the built-in provider.",
+  "description": "Develop and edit content locally with the built-in provider.",
+  "body": "<p>Set the CMS provider to <code>local</code> in <code>plenti.json</code>:</p><pre><code>&amp;#123;\n  \"cms\": &amp;#123; \"provider\": \"local\" &amp;#125;\n&amp;#125;</code></pre><p>Run <code>plenti serve</code>, use the login control, and open the editing interface. Changes update local content and media files. Review the changes with Git, then commit or discard them as usual.</p><h2>New content</h2><p>Collections use <code>_defaults.json</code> as their starting point. If it is missing, the CMS can copy an existing item into a new draft without modifying the original. Drafts are not committed until saved.</p><h2>Discoverable fields</h2><p>The CMS infers controls from content values. Add <code>_fieldtypes.json</code> when you need richer inputs, labels, choices, or validation.</p>"
+}

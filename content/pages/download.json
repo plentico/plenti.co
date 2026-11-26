@@ -1,21 +1,8 @@
 {
-    "title": "Download",
-    "os": [
-        {
-            "title": "Mac",
-            "img": "mac.svg"
-        },
-        {
-            "title": "Windows",
-            "img": "windows.svg"
-        },
-        {
-            "title": "Linux",
-            "img": "linux.svg"
-        }
-    ],
-  "meta": {
-    "desc": "Download the latest version of the Plenti Svelte static site generator",
-    "keywords": "install, download, binary, package manager, brew, snap, scoop"
-  }
+  "slug": "download",
+  "title": "One small download. A whole website.",
+  "eyebrow": "Download Plenti v0.8.6",
+  "intro": "No Node.js. No Go toolchain. No dependency install. Choose your platform and start building.",
+  "description": "Download Plenti for macOS, Linux, or Windows.",
+  "body": "<div class='download-grid'><section><span class='os-number'>01 / macOS</span><h2>Homebrew</h2><p>Add the Plentico tap, then install the CLI.</p><pre><code>brew tap plentico/homebrew-plenti\nbrew install plenti</code></pre></section><section><span class='os-number'>02 / Linux</span><h2>Snap</h2><p>Install from Snapcraft on supported Linux distributions.</p><pre><code>snap install plenti</code></pre></section><section><span class='os-number'>03 / Windows</span><h2>Scoop</h2><p>Add the Plenti bucket, then install the CLI.</p><pre><code>scoop bucket add plenti https://github.com/plentico/scoop-plenti\nscoop install plenti</code></pre></section></div><div class='download-manual'><div><h2>Prefer a manual install?</h2><p>Download the binary for your operating system from GitHub, extract it, and move it somewhere in your PATH.</p></div><a class='button button-primary' href='https://github.com/plentico/plenti/releases/tag/v0.8.6'>Browse v0.8.6 releases \u2197</a></div><h2>Check your installation</h2><p>Open a new terminal and run <code>plenti --help</code>. You should see the available commands. Then create your first site:</p><pre><code>plenti new site my-site\ncd my-site\nplenti serve</code></pre><p>Visit <a href='http://localhost:3000'>localhost:3000</a>. Your new site is ready for content.</p>"
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "schemas",
+  "title": "Defaults & field types",
+  "group": "Content",
+  "order": 12,
+  "intro": "Shape the CMS with explicit controls, useful choices, and new-item defaults.",
+  "description": "Shape the CMS with explicit controls, useful choices, and new-item defaults.",
+  "body": "<p>For a collection, add <code>_fieldtypes.json</code> beside its content files. Plenti infers common types from JSON values, but explicit definitions unlock richer controls.</p><pre><code>&amp;#123;\n  \"title\": &amp;#123; \"type\": \"text\", \"options\": &amp;#123; \"required\": true &amp;#125; &amp;#125;,\n  \"status\": &amp;#123;\n    \"type\": \"select\",\n    \"options\": &amp;#123; \"choices\": [\"draft\", \"published\"], \"default\": \"draft\" &amp;#125;\n  &amp;#125;,\n  \"body\": &amp;#123; \"type\": \"rich_text\", \"options\": &amp;#123; \"toolbar\": \"all\" &amp;#125; &amp;#125;,\n  \"published\": \"boolean\"\n&amp;#125;</code></pre><p>Use <code>_defaults.json</code> to provide initial values for new collection entries. Single content types use an adjacent field-types file, such as <code>content/index._fieldtypes.json</code>; the homepage uses <code>content/_index.fieldtypes.json</code>.</p><h2>Supported field types</h2><p><code>text</code>, <code>textarea</code>, <code>number</code>, <code>boolean</code>, <code>date</code>, <code>time</code>, <code>rich_text</code>, <code>select</code>, <code>checkbox</code>, <code>radio</code>, <code>reference</code>, <code>references</code>, <code>id</code>, <code>media</code>, <code>component</code>, and <code>list_text</code>.</p><p>Common options include <code>label</code>, <code>disabled</code>, <code>hidden</code>, and <code>required</code>. Nested object definitions can use dot-separated keys such as <code>seo.title</code>.</p>"
+}

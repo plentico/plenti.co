@@ -1,0 +1,9 @@
+{
+  "slug": "template-data",
+  "title": "Template data",
+  "group": "Templating",
+  "order": 22,
+  "intro": "Work with content, allContent, env, and user\u2014the default props supplied by Plenti.",
+  "description": "Work with content, allContent, env, and user\u2014the default props supplied by Plenti.",
+  "body": "<h2><code>content</code></h2><p>The current node, including <code>fields</code>, <code>type</code>, <code>path</code>, <code>filepath</code>, and <code>filename</code>. Paginated pages also have <code>content.pager</code>.</p><h2><code>allContent</code></h2><p>An array of every content node. Filter and sort it with normal JavaScript array operations:</p><pre><code>&amp;#45;&amp;#45;&amp;#45;\nprop allContent;\nlet posts = allContent\n  .filter(node =&gt; node.type === \"posts\")\n  .sort((a, b) =&gt; a.fields.date.localeCompare(b.fields.date));\n&amp;#45;&amp;#45;&amp;#45;</code></pre><p>Declare <code>prop allContent;</code> in the content layout to receive the complete collection. Other pages receive an empty array unless they use pagination. Plenti writes a shared <code>/core/allContent.json</code> resource for hydration.</p><h2><code>env</code></h2><p>Build values including <code>local</code>, <code>baseurl</code>, <code>fingerprint</code>, <code>sitevars</code>, <code>routes</code>, and <code>cms</code>. Custom <code>sitevars</code> come from <code>plenti.json</code>.</p><h2><code>user</code></h2><p>CMS authentication state and actions. Static rendering starts with <code>user.loggedIn</code> false; hydration updates it from the browser session.</p>"
+}

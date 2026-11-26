@@ -1,0 +1,9 @@
+---
+prop content;
+---
+<section class="simple-page shell">
+  <p class="eyebrow">{content.fields.eyebrow}</p>
+  <h1>{content.fields.title}</h1>
+  <p class="page-lede">{content.fields.intro}</p>
+  <div class="prose page-prose">{content.fields.body | html}</div>
+</section>

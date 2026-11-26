@@ -1,0 +1,9 @@
+{
+  "slug": "cms",
+  "title": "CMS setup",
+  "group": "CMS",
+  "order": 40,
+  "intro": "Add browser-based editing and authentication directly to your Plenti site.",
+  "description": "Add browser-based editing and authentication directly to your Plenti site.",
+  "body": "<p>The integrated CMS edits the same JSON files used by the build. Mount it in the base layout and load its assets when the user is authenticated.</p><h2>Base layout</h2><pre><code>&amp;#123;if user.loggedIn&amp;#125;\n  &lt;div plenti-cms&gt;&lt;/div&gt;\n&amp;#123;/if&amp;#125;\n&lt;'../content/&amp;#123;content.type&amp;#125;.pico' &amp;#123;content&amp;#125; /&gt;</code></pre><h2>Head layout</h2><pre><code>&amp;#123;if user.loggedIn&amp;#125;\n  &lt;script src=\"/core/cms/cms.js\"&gt;&lt;/script&gt;\n  &lt;link rel=\"stylesheet\" href=\"/core/cms/cms.css\" /&gt;\n&amp;#123;/if&amp;#125;</code></pre><h2>Login</h2><pre><code>&amp;#123;if !user.loggedIn&amp;#125;\n  &lt;button onclick=\"&amp;#123;user.login()&amp;#125;\"&gt;Login&lt;/button&gt;\n&amp;#123;/if&amp;#125;</code></pre><p>Declare <code>prop user;</code> in each layout that references it and forward the prop from the base layout.</p><blockquote><p>Static HTML initially renders logged out. Pattr hydrates the page and updates the interface from the browser's authentication state.</p></blockquote>"
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "routing",
+  "title": "Paths & route overrides",
+  "group": "Routing & configuration",
+  "order": 30,
+  "intro": "Control URLs with filename routes, field tokens, and file-specific overrides.",
+  "description": "Control URLs with filename routes, field tokens, and file-specific overrides.",
+  "body": "<p>By default, nested content uses its path below the type folder. <code>content/posts/hello.json</code> renders at <code>/hello</code>.</p><h2>Type routes</h2><p>Set route patterns in <code>plenti.json</code>. Field values are slugified before insertion.</p><pre><code>&amp;#123;\n  \"routes\": &amp;#123;\n    \"posts\": \"blog/:fields(title)\"\n  &amp;#125;\n&amp;#125;</code></pre><p>A post titled \u201cHello World\u201d now renders at <code>/blog/hello-world</code>.</p><h2>Slug routes</h2><p>Add a <code>slug</code> field when you want stable, explicit URLs. This site uses <code>/docs/:fields(slug)</code> for documentation and <code>/:fields(slug)</code> for standalone pages.</p><h2>File-specific routes</h2><p>A key ending in <code>.json</code> targets one content file relative to <code>content/</code> and takes precedence over the type route. This is useful when an aggregate and detail collection share a name.</p>"
+}

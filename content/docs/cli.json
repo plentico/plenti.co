@@ -1,0 +1,9 @@
+{
+  "slug": "cli",
+  "title": "CLI reference",
+  "group": "Build & deploy",
+  "order": 52,
+  "intro": "A compact reference for scaffolding, development, builds, and customization.",
+  "description": "A compact reference for scaffolding, development, builds, and customization.",
+  "body": "<h2><code>plenti new site NAME</code></h2><p>Create a new site scaffold. Use a relative directory name, then move into it.</p><h2><code>plenti new type NAME</code></h2><p>Scaffold a content type with structured fields.</p><h2><code>plenti new component NAME</code></h2><p>Scaffold a reusable content component.</p><h2><code>plenti serve</code></h2><p>Build and serve locally. Useful flags include <code>--port</code>, <code>--ssl</code>, <code>--local=false</code>, and <code>--build=false</code>.</p><h2><code>plenti build</code></h2><p>Create deployable output. Use <code>--output</code>, <code>--config</code>, <code>--verbose</code>, or <code>--profile</code> as needed.</p><h2><code>plenti eject</code></h2><p>Copy core runtime files into your project for customization. Ejected files are yours to maintain and may need manual updates with future Plenti releases. Use <code>--all</code> to eject all core files.</p><h2>Command help</h2><pre><code>plenti COMMAND --help</code></pre><p>Check the help for your installed binary before scripting CI commands.</p>"
+}

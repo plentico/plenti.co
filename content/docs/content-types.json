@@ -1,0 +1,9 @@
+{
+  "slug": "content-types",
+  "title": "Content types & indexes",
+  "group": "Content",
+  "order": 11,
+  "intro": "Use folders for collections and _index.json for real section landing pages.",
+  "description": "Use folders for collections and _index.json for real section landing pages.",
+  "body": "<p>A content type normally corresponds to a folder and a template of the same name. Files in <code>content/posts/</code> use <code>layouts/content/posts.pico</code>.</p><h2>Collection defaults</h2><p>Use <code>content/posts/_defaults.json</code> for new-item values and <code>content/posts/_fieldtypes.json</code> for editor controls. Underscore-prefixed configuration files are not rendered.</p><h2>True index pages</h2><p><code>content/_index.json</code> renders at <code>/</code>. A nested <code>content/events/_index.json</code> renders at <code>/events/</code> and can list event nodes with <code>allContent</code>.</p><p>This differs from a regular <code>content/pages/index.json</code>, which renders at <code>/index</code>, not the site root.</p><h2>Scaffold a type</h2><pre><code>plenti new type posts</code></pre><p>Check the generated files and adjust their fields to match your project.</p>"
+}

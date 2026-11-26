@@ -1,9 +1,20 @@
 {
-	"routes": {
-		"pages": "/:filename"
-	},
-	"build": "public",
-	"local": {
-		"port": 3000
-	}
+  "baseurl": "/",
+  "build": "public",
+  "base_layout": "global/html.pico",
+  "routes": {
+    "pages": "/:fields(slug)",
+    "docs": "/docs/:fields(slug)"
+  },
+  "sitevars": {
+    "version": "0.8.6",
+    "github": "https://github.com/plentico/plenti"
+  },
+  "local": {
+    "port": 3000
+  },
+  "cms": {
+    "provider": "local"
+  }
 }
+

@@ -1,0 +1,9 @@
+{
+  "slug": "styles-scripts",
+  "title": "Styles & browser scripts",
+  "group": "Templating",
+  "order": 23,
+  "intro": "Choose scoped component CSS, global static assets, and lightweight interactions.",
+  "description": "Choose scoped component CSS, global static assets, and lightweight interactions.",
+  "body": "<h2>Scoped styles</h2><p>Use a <code>&lt;style&gt;</code> element inside a Pico template for styles owned by that component.</p><h2>Global styles</h2><p>Place shared CSS in <code>static/</code> and reference it from <code>layouts/global/head.pico</code>. Appending <code>env.fingerprint</code> as a query value gives each build a fresh asset URL.</p><pre><code>&lt;link rel=\"stylesheet\" href=\"/global.css?v=&amp;#123;env.fingerprint&amp;#125;\" /&gt;</code></pre><h2>Scripts</h2><p>Plenti handles Pattr hydration automatically. Add custom browser JavaScript as a static file and include it with a normal script tag. No bundler or package installation is built into v0.8.6.</p><p>Keep progressive enhancement in mind: navigation and content should remain useful before client-side JavaScript runs.</p>"
+}

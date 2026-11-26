@@ -1,0 +1,8 @@
+{
+  "slug": { "type": "text", "options": { "required": true } },
+  "title": { "type": "text", "options": { "required": true } },
+  "eyebrow": "text",
+  "intro": { "type": "textarea" },
+  "description": { "type": "textarea" },
+  "body": { "type": "rich_text", "options": { "toolbar": "all" } }
+}

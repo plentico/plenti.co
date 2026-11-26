@@ -1,0 +1,22 @@
+---
+import Head from "./head.pico";
+import Header from "../components/header.pico";
+import Footer from "../components/footer.pico";
+prop content;
+prop allContent;
+prop env;
+prop user;
+---
+<!DOCTYPE html>
+<html lang="en">
+  <Head {content} {env} {user} />
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    {if user.loggedIn}<div plenti-cms></div>{/if}
+    <Header {content} {env} {user} />
+    <main id="main-content">
+      <='../content/{content.type}.pico' {content} {allContent} {env} />
+    </main>
+    <Footer />
+  </body>
+</html>
