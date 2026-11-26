@@ -2,20 +2,51 @@
 prop content;
 prop env;
 ---
+<svg class="svg-defs" aria-hidden="true"><defs><symbol id="perry-line" viewBox="0 0 820 540"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path class="draw draw-body" pathLength="1" stroke-width="3.2" style="stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s forwards" d="M77 292C102 173 224 93 346 91c126-2 213 63 306 122 82 53 145 118 118 199-31 93-164 105-270 48-63-34-100-65-167-49-69 17-83 79-160 78-94-1-141-67-119-141 11-37 33-57 16-89Z"/><path class="draw" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s forwards" d="M117 129C65 98 17 118 31 157c14 38 86 24 119-1M584 395c75-44 144-13 150 42 7 60-66 63-107 28M36 273c39-26 71-39 121-38"/><path class="draw draw-eye" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s forwards" d="M286 180c-51 1-84 40-83 91 1 57 38 90 83 90 47 0 83-39 82-92-1-52-35-90-82-89Zm145 0c-51 1-84 40-83 91 1 57 38 90 83 90 47 0 83-39 82-92-1-52-35-90-82-89Z"/><path class="eye-pupil" fill="currentColor" stroke="none" d="M292 255c-11 0-18 9-18 21s7 23 18 23 18-11 18-23-7-21-18-21Zm145 0c-11 0-18 9-18 21s7 23 18 23 18-11 18-23-7-21-18-21Z"/><path class="draw" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s forwards" d="M269 317c29 22 156 24 193-1M161 279c-38-2-61 18-58 43M564 241c31-4 52 11 50 31"/><path class="draw" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s forwards" d="M690 418c7-13 18-18 27-8M704 402c7 14 3 25-11 27M197 474c-6-13-17-18-27-8M184 490c-6-14-2-25 12-27"/></g></symbol><symbol id="perry-eyes" viewBox="0 0 300 180"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M105 42c-39 0-64 25-64 56 0 33 26 51 64 51s63-21 63-53c0-31-25-54-63-54Zm131 0c-39 0-64 25-64 56 0 33 26 51 64 51s63-21 63-53c0-31-25-54-63-54Z"/><g class="eye-dots" fill="currentColor" stroke="none"><circle cx="111" cy="98" r="11"/><circle cx="248" cy="98" r="11"/></g></g></symbol><symbol id="perry-orb" viewBox="0 0 200 200"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="91"/><path d="M70 70c-15 2-24 17-22 35 2 20 13 32 29 31 15-1 24-16 22-36-2-19-13-31-29-30Zm63 0c-15 2-24 17-22 35 2 20 13 32 29 31 15-1 24-16 22-36-2-19-13-31-29-30Z"/></g></symbol></defs></svg>
 <section class="hero">
-  <div class="hero-meta shell"><span>STATIC SITE GENERATOR / GIT CMS</span><span>OPEN SOURCE · V{env.sitevars.version}</span></div>
-  <div class="hero-stage" data-perry-stage>
-    <h1><span>MAKE LIGHT</span><span>WORK<span class="hero-period">.</span></span></h1>
-    <div class="perry-wrap" data-perry><img src="/perry.webp" alt="Perry, the Plenti planarian mascot" width="900" height="582" /></div>
-    <span class="shape shape-square" aria-hidden="true"></span><span class="shape shape-circle" aria-hidden="true"></span><span class="shape shape-cross" aria-hidden="true">+</span><span class="shape shape-line" aria-hidden="true"></span>
-    <span class="hero-sticker">NO NODE<br />REQUIRED ↗</span>
+  <div class="hero-meta shell"><span>STATIC SITE GENERATOR</span><span>EST. 2018 / OPEN SOURCE</span><span>GIT CMS INCLUDED</span></div>
+  <div class="hero-canvas" data-hero>
+    <p class="hero-whisper">a small tool<br />for <em>big ideas</em></p>
+    <h1 aria-label="Plenti"><span>P</span><span>L</span><span>E</span><span>N</span><span>T</span><span>I</span></h1>
+    <svg class="hero-perry" viewBox="0 0 820 540" data-float aria-hidden="true"><use href="#perry-line"></use></svg>
+    <span class="doodle doodle-mark" aria-hidden="true">✳</span>
+    <span class="doodle doodle-ring" aria-hidden="true"></span>
+    <span class="doodle doodle-caret" aria-hidden="true">↘</span>
+    <span class="hero-side-note" aria-hidden="true">NO BUILD STEP<br />NO HEAVY LIFTING<br />NO NONSENSE</span>
+    <div class="hero-caption"><span>01</span><p>Websites with less machinery<br />and more <em>character.</em></p></div>
   </div>
-  <div class="hero-bottom shell"><p>A fast static site generator with an integrated Git CMS. Less tooling. More making.</p><a class="round-link magnetic" href="/docs/quick-start/" aria-label="Start building"><span>START<br />BUILDING</span><b>↗</b></a><div class="scroll-note"><span></span> SCROLL TO EXPLORE</div></div>
+  <div class="hero-bottom shell"><p>Plenti is a fast static site generator with a Git-backed CMS. One little binary for your whole website.</p><a class="enter-link magnetic" href="/docs/quick-start/"><span>Start making</span><b>→</b></a><span class="scroll-cue"><i></i>SCROLL SLOWLY</span></div>
 </section>
-<div class="marquee" aria-label="Plenti features"><div class="marquee-track"><span>ONE BINARY <i>✳</i> ZERO NODE_MODULES <i>✳</i> PICO TEMPLATES <i>✳</i> CMS INCLUDED <i>✳</i> STATIC OUTPUT <i>✳</i></span><span aria-hidden="true">ONE BINARY <i>✳</i> ZERO NODE_MODULES <i>✳</i> PICO TEMPLATES <i>✳</i> CMS INCLUDED <i>✳</i> STATIC OUTPUT <i>✳</i></span></div></div>
-<section class="manifesto shell reveal"><p class="section-kicker">01 / THE IDEA</p><h2>THE WEB DOESN'T<br />NEED MORE <span>WEIGHT.</span></h2><div class="manifesto-copy"><p>Plenti keeps the distance between an idea and a finished website refreshingly short. Content in. Templates in. A fast, portable website out.</p><a class="arrow-link" href="/about/">WHY PLENTI <span>↗</span></a></div></section>
-<section class="features shell"><a class="feature-row reveal" href="/docs/pico-templates/"><span class="feature-number">01</span><div><h3>TEMPLATES THAT MAKE SENSE.</h3><p>HTML-minded Pico templates with JavaScript expressions. No new mental model required.</p></div><span class="feature-arrow">↗</span></a><a class="feature-row reveal" href="/docs/cms/"><span class="feature-number">02</span><div><h3>EDITING, ALREADY INCLUDED.</h3><p>A friendly Git-backed CMS built right into your site. Your content stays portable JSON.</p></div><span class="feature-arrow">↗</span></a><a class="feature-row reveal" href="/docs/deployment/"><span class="feature-number">03</span><div><h3>DEPLOY ANYWHERE.</h3><p>Plain static output. No required cloud, database, server runtime, or vendor lock-in.</p></div><span class="feature-arrow">↗</span></a></section>
-<section class="workflow-section"><div class="shell workflow-grid"><div class="workflow-copy reveal"><p class="section-kicker">02 / THE WORKFLOW</p><h2>ZERO TO<br /><span>ONLINE.</span></h2><p>One command to start. One to see it live.<br />One to ship it.</p><a class="button button-light magnetic" href="/docs/quick-start/">READ THE QUICK START ↗</a></div><div class="terminal reveal"><div class="terminal-top"><span>YOUR-NEXT-SITE — ZSH</span><span>● ● ●</span></div><div class="terminal-line"><span>$</span><code>plenti new site my-site</code></div><div class="terminal-line"><span>$</span><code>cd my-site</code></div><div class="terminal-line"><span>$</span><code>plenti serve</code><i>↵</i></div><div class="terminal-success"><span>✓</span> YOUR SITE IS GROWING AT<br /><strong>LOCALHOST:3000</strong><b class="terminal-cursor"></b></div><div class="terminal-perry"><img src="/perry.webp" alt="" width="900" height="582" /></div></div></div></section>
-<section class="install-section shell reveal"><div><p class="section-kicker">03 / GET PLENTI</p><h2>SMALL TOOL.<br /><span>BIG RELIEF.</span></h2></div><button class="install-command" data-copy="brew install plentico/homebrew-plenti/plenti"><span>$</span><code>brew install plentico/homebrew-plenti/plenti</code><b>COPY</b></button></section>
-<section class="closing"><div class="shell reveal"><p class="section-kicker">OPEN SOURCE / OPEN POSSIBILITIES</p><h2>MAKE<br />SOMETHING<span>.</span></h2><a class="round-link round-link-light magnetic" href="/download/"><span>DOWNLOAD<br />PLENTI</span><b>↓</b></a></div></section>
+<div class="running-line" aria-label="One binary, zero node_modules, Pico templates, CMS included"><div><span>ONE BINARY <b>@</b> ZERO NODE_MODULES <b>@</b> PICO TEMPLATES <b>@</b> CMS INCLUDED <b>@</b></span><span aria-hidden="true">ONE BINARY <b>@</b> ZERO NODE_MODULES <b>@</b> PICO TEMPLATES <b>@</b> CMS INCLUDED <b>@</b></span></div></div>
+<section class="slow-scene" data-scene>
+  <div class="sticky-scene">
+    <div class="blob blob-a"></div><div class="blob blob-b"></div><div class="blob blob-c"></div>
+    <div class="scene-grid"><p class="kicker">A QUIETER WAY TO BUILD</p><p class="scene-counter">( 01 — 03 )</p></div>
+    <div class="scene-type" data-scene-type><span>LESS</span><span>MACHINE.</span></div>
+    <p class="scene-quote">The distance between an idea<br />and a website should be <em>short.</em></p>
+    <svg class="scene-eyes" viewBox="0 0 300 180" data-eyes aria-hidden="true"><use href="#perry-eyes"></use></svg>
+    <div class="scene-foot"><span>Plenti keeps the tools out of the way.</span><span>CONTENT IN → SITE OUT</span></div>
+  </div>
+</section>
+<section class="editorial shell">
+  <div class="editorial-head reveal"><p class="kicker">THE PLENTI PHILOSOPHY</p><svg class="editorial-eyes" data-drift="-55" viewBox="0 0 300 180" aria-hidden="true"><use href="#perry-eyes"></use></svg><div><h2>A WEBSITE<br />SHOULD FEEL<br /><span class="outline">UNCOMMONLY</span><br /><em>light.</em></h2><p class="editorial-lede">No plugin maze. No bundler configuration. No database to babysit. Just content, templates, and a tiny Go binary doing one job well.</p></div></div>
+  <div class="ideas">
+    <article class="idea reveal"><span class="idea-no">i.</span><svg class="idea-doodle" data-drift="-35" viewBox="0 0 200 200" aria-hidden="true"><use href="#perry-orb"></use></svg><h3>WRITE LIKE<br /><em>yourself.</em></h3><p>Content lives in human-readable JSON. Use it in your templates, edit it in the CMS, keep it forever in Git.</p><a href="/docs/content/">The content model <span>↗</span></a></article>
+    <article class="idea idea-offset reveal"><span class="idea-no">ii.</span><span class="idea-asterisk" data-drift="-45" aria-hidden="true">✳</span><h3>TEMPLATES<br />WITHOUT <em>theatre.</em></h3><p>Pico is HTML-shaped and JavaScript-powered. If you know a webpage, you already know where to begin.</p><a href="/docs/pico-templates/">Meet Pico <span>↗</span></a></article>
+    <article class="idea reveal"><span class="idea-no">iii.</span><span class="idea-spiral" data-drift="-30" aria-hidden="true"></span><h3>OUTPUT THAT<br /><em>outlasts.</em></h3><p>Static HTML, CSS, and JavaScript. Put it on any host. There is no Plenti cloud waiting to disappear.</p><a href="/docs/deployment/">Deploy anywhere <span>↗</span></a></article>
+  </div>
+</section>
+<section class="process">
+  <div class="shell process-top"><p class="kicker">THREE SMALL COMMANDS</p><span>FROM NOTHING<br />TO ONLINE</span></div>
+  <div class="process-track" data-process>
+    <div class="process-line"><i></i></div>
+    <article><span>01</span><code>plenti new site my-site</code><p>Begin with a whole site.</p></article>
+    <article><span>02</span><code>plenti serve</code><p>Watch it come alive.</p></article>
+    <article><span>03</span><code>plenti build</code><p>Leave with plain files.</p></article>
+    <svg class="process-current" viewBox="0 0 1440 520" preserveAspectRatio="none" aria-hidden="true"><path d="M-60 25C125 45 150 300 380 320s260-190 470-140 228 285 456 243 166-243 394-274 235 95 420 64" /></svg>
+  </div>
+  <div class="shell process-bottom"><p>That’s the whole ceremony.<br /><em>Really.</em></p><a class="enter-link enter-light" href="/docs/quick-start/"><span>Read the quick start</span><b>→</b></a></div>
+</section>
+<section class="install-section shell reveal"><p class="kicker">INSTALL PLENTI</p><svg class="install-eyes" data-drift="-75" viewBox="0 0 300 180" aria-hidden="true"><use href="#perry-eyes"></use></svg><h2>SMALL ENOUGH<br />TO <em>remember.</em></h2><div class="install-row"><button class="install-command" data-copy="brew install plentico/homebrew-plenti/plenti"><span>$</span><code>brew install plentico/homebrew-plenti/plenti</code><b>COPY</b></button><p>macOS via Homebrew.<br />Other platforms at <a href="/download/">download ↗</a></p></div></section>
+<section class="finale"><div class="finale-inner shell"><p class="kicker">OPEN SOURCE / OPEN POSSIBILITIES</p><h2>MAKE<br />SOMETHING<br /><em>oddly good.</em></h2><svg class="finale-perry" data-drift="45" viewBox="0 0 820 540" aria-hidden="true"><use href="#perry-line"></use></svg><a class="enter-link enter-light" href="/download/"><span>Download Plenti</span><b>↓</b></a><p class="finale-foot">FREE TO USE / FREE TO CHANGE / YOURS</p></div></section>
 <script src="/site.js?v={env.fingerprint}" defer></script>
