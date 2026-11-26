@@ -9,9 +9,10 @@ prop env;
     <p class="hero-whisper">a small tool<br />for <em>big ideas</em></p>
     <h1 aria-label="Plenti"><span>P</span><span>L</span><span>E</span><span>N</span><span>T</span><span>I</span></h1>
     <svg class="hero-perry" viewBox="0 0 820 540" data-float aria-hidden="true"><use href="#perry-line"></use></svg>
-    <span class="doodle doodle-mark" aria-hidden="true">✳</span>
-    <span class="doodle doodle-ring" aria-hidden="true"></span>
-    <span class="doodle doodle-caret" aria-hidden="true">↘</span>
+    <span class="shape shape-square" aria-hidden="true"></span>
+    <span class="shape shape-circle" aria-hidden="true"></span>
+    <span class="shape shape-cross" aria-hidden="true">+</span>
+    <span class="shape shape-line" aria-hidden="true"></span>
     <span class="hero-side-note" aria-hidden="true">NO BUILD STEP<br />NO HEAVY LIFTING<br />NO NONSENSE</span>
     <div class="hero-caption"><span>01</span><p>Websites with less machinery<br />and more <em>character.</em></p></div>
   </div>
@@ -21,11 +22,35 @@ prop env;
 <section class="slow-scene" data-scene>
   <div class="sticky-scene">
     <div class="blob blob-a"></div><div class="blob blob-b"></div><div class="blob blob-c"></div>
+    <span class="shape scene-shape scene-shape-square" aria-hidden="true"></span><span class="shape scene-shape scene-shape-circle" aria-hidden="true"></span><span class="shape scene-shape scene-shape-cross" aria-hidden="true">+</span><span class="shape scene-shape scene-shape-line" aria-hidden="true"></span>
     <div class="scene-grid"><p class="kicker">A QUIETER WAY TO BUILD</p><p class="scene-counter">( 01 — 03 )</p></div>
-    <div class="scene-type" data-scene-type><span>LESS</span><span>MACHINE.</span></div>
-    <p class="scene-quote">The distance between an idea<br />and a website should be <em>short.</em></p>
-    <svg class="scene-eyes" viewBox="0 0 300 180" data-eyes aria-hidden="true"><use href="#perry-eyes"></use></svg>
-    <div class="scene-foot"><span>Plenti keeps the tools out of the way.</span><span>CONTENT IN → SITE OUT</span></div>
+    <div class="scene-stage" aria-hidden="true">
+      <div class="browser">
+        <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">clayandquiet.com</span><span class="browser-state">PUBLISHED</span></div>
+        <div class="browser-page">
+          <div class="mock-nav"><span class="mock-brand">CLAY <b>&amp;</b> QUIET</span><span class="mock-links">WORK&nbsp;&nbsp;STUDIO&nbsp;&nbsp;JOURNAL</span><span class="mock-cart">BAG (0)</span></div>
+          <div class="mock-hero">
+            <div class="mock-copy"><p class="mock-eyebrow">CERAMICS / PORTLAND, OR</p><strong class="mock-title">Objects for<br /><em>slow mornings.</em></strong><p class="mock-body">Hand-thrown stoneware for the quiet rituals of a day.</p><span class="mock-button">SHOP THE COLLECTION <b>↗</b></span></div>
+            <div class="mock-object"><span class="vase"></span><span class="object-note">NO. 04 / STONEWARE</span></div>
+          </div>
+          <div class="mock-foot"><span>SMALL BATCH / HAND THROWN</span><span>PORTLAND, OREGON</span></div>
+        </div>
+      </div>
+      <aside class="cms-tray">
+        <div class="cms-head"><span>PLENTI CMS</span><span class="cms-status"><i></i>EDITING</span></div>
+        <div class="cms-tabs"><span class="is-active">CONTENT</span><span>MEDIA</span><span>HISTORY</span></div>
+        <div class="cms-body">
+          <div class="cms-section-head"><span>HOME / HERO</span><span>•••</span></div>
+          <div class="cms-field is-linked"><span class="cms-label">HEADLINE <i>TEXT</i></span><span class="cms-input">Objects for slow mornings.<b class="cms-caret"></b></span></div>
+          <div class="cms-field"><span class="cms-label">INTRO <i>TEXT</i></span><span class="cms-input cms-input-copy">Hand-thrown stoneware for the quiet rituals of a day.</span></div>
+          <div class="cms-media-row"><span class="cms-thumb"><i></i></span><div><span class="cms-label">FEATURED IMAGE</span><span class="cms-file">vase-04.webp</span></div><b>REPLACE</b></div>
+          <div class="cms-types"><span class="cms-label">COLLECTIONS</span><span>HOME <i>04</i></span><span>ABOUT <i>08</i></span><span>JOURNAL <i>12</i></span></div>
+          <div class="cms-save"><span>SAVE CHANGES</span><b>⌘ S</b></div>
+        </div>
+        <div class="cms-commit"><span>GIT</span><p>Every save is a commit.<br /><i>a3f92c8 / main</i></p></div>
+      </aside>
+    </div>
+    <div class="scene-foot"><span>Plenti keeps the tools out of the way.</span><span>EDIT THE WORDS / KEEP THE SITE</span></div>
   </div>
 </section>
 <section class="editorial shell">
