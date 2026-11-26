@@ -3,27 +3,6 @@ if (!reducedMotion) document.documentElement.classList.add('motion-ready');
 const clamp = (value, min = 0, max = 1) => Math.min(max, Math.max(min, value));
 
 if (!reducedMotion) {
-  const hero = document.querySelector('[data-hero]');
-  const perry = hero?.querySelector('[data-float]');
-  const heroTitle = hero?.querySelector('h1');
-  const eyes = document.querySelector('[data-eyes] .eye-dots');
-
-  if (hero && perry) {
-    hero.addEventListener('pointermove', (event) => {
-      const bounds = hero.getBoundingClientRect();
-      const x = (event.clientX - bounds.left) / bounds.width - .5;
-      const y = (event.clientY - bounds.top) / bounds.height - .5;
-      perry.style.translate = `${x * 20}px ${y * 14}px`;
-      if (heroTitle) heroTitle.style.translate = `${x * -7}px ${y * -4}px`;
-      if (eyes) eyes.style.transform = `translate(${x * 14}px, ${y * 10}px)`;
-    });
-    hero.addEventListener('pointerleave', () => {
-      perry.style.translate = '';
-      if (heroTitle) heroTitle.style.translate = '';
-      if (eyes) eyes.style.transform = '';
-    });
-  }
-
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
@@ -34,18 +13,12 @@ if (!reducedMotion) {
   }, { threshold: .1, rootMargin: '0px 0px -40px' });
   document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
 
-  const scene = document.querySelector('[data-scene]');
   const process = document.querySelector('[data-process]');
   const drifters = [...document.querySelectorAll('[data-drift]')];
   let queued = false;
 
-  const updateScrollScenes = () => {
-    if (scene) {
-      const bounds = scene.getBoundingClientRect();
-      const distance = bounds.height - window.innerHeight;
-      const progress = clamp(-bounds.top / Math.max(distance, 1));
-      scene.style.setProperty('--scene-p', progress.toFixed(4));
-    }
+  // Motion follows normal scrolling; nothing is pinned or hijacked.
+  const updateScrollMotion = () => {
     if (process) {
       const bounds = process.getBoundingClientRect();
       const progress = clamp((window.innerHeight * .8 - bounds.top) / bounds.height);
@@ -63,13 +36,13 @@ if (!reducedMotion) {
   const requestUpdate = () => {
     if (!queued) {
       queued = true;
-      requestAnimationFrame(updateScrollScenes);
+      requestAnimationFrame(updateScrollMotion);
     }
   };
 
   window.addEventListener('scroll', requestUpdate, { passive: true });
   window.addEventListener('resize', requestUpdate);
-  updateScrollScenes();
+  updateScrollMotion();
 }
 
 document.querySelectorAll('[data-copy]').forEach((button) => {

@@ -2,28 +2,14 @@
 prop content;
 prop env;
 ---
-<svg class="svg-defs" aria-hidden="true"><defs><symbol id="perry-line" viewBox="0 0 820 540"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path class="draw draw-body" pathLength="1" stroke-width="3.2" style="stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s forwards" d="M77 292C102 173 224 93 346 91c126-2 213 63 306 122 82 53 145 118 118 199-31 93-164 105-270 48-63-34-100-65-167-49-69 17-83 79-160 78-94-1-141-67-119-141 11-37 33-57 16-89Z"/><path class="draw" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s forwards" d="M117 129C65 98 17 118 31 157c14 38 86 24 119-1M584 395c75-44 144-13 150 42 7 60-66 63-107 28M36 273c39-26 71-39 121-38"/><path class="draw draw-eye" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s forwards" d="M286 180c-51 1-84 40-83 91 1 57 38 90 83 90 47 0 83-39 82-92-1-52-35-90-82-89Zm145 0c-51 1-84 40-83 91 1 57 38 90 83 90 47 0 83-39 82-92-1-52-35-90-82-89Z"/><path class="eye-pupil" fill="currentColor" stroke="none" d="M292 255c-11 0-18 9-18 21s7 23 18 23 18-11 18-23-7-21-18-21Zm145 0c-11 0-18 9-18 21s7 23 18 23 18-11 18-23-7-21-18-21Z"/><path class="draw" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s forwards" d="M269 317c29 22 156 24 193-1M161 279c-38-2-61 18-58 43M564 241c31-4 52 11 50 31"/><path class="draw" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s forwards" d="M690 418c7-13 18-18 27-8M704 402c7 14 3 25-11 27M197 474c-6-13-17-18-27-8M184 490c-6-14-2-25 12-27"/></g></symbol><symbol id="perry-eyes" viewBox="0 0 300 180"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M105 42c-39 0-64 25-64 56 0 33 26 51 64 51s63-21 63-53c0-31-25-54-63-54Zm131 0c-39 0-64 25-64 56 0 33 26 51 64 51s63-21 63-53c0-31-25-54-63-54Z"/><g class="eye-dots" fill="currentColor" stroke="none"><circle cx="111" cy="98" r="11"/><circle cx="248" cy="98" r="11"/></g></g></symbol><symbol id="perry-orb" viewBox="0 0 200 200"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="91"/><path d="M70 70c-15 2-24 17-22 35 2 20 13 32 29 31 15-1 24-16 22-36-2-19-13-31-29-30Zm63 0c-15 2-24 17-22 35 2 20 13 32 29 31 15-1 24-16 22-36-2-19-13-31-29-30Z"/></g></symbol></defs></svg>
+<svg class="svg-defs" aria-hidden="true"><defs><symbol id="perry-line" viewBox="0 0 820 540"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path class="draw draw-body" pathLength="1" stroke-width="3.2" style="stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s both" d="M77 292C102 173 224 93 346 91c126-2 213 63 306 122 82 53 145 118 118 199-31 93-164 105-270 48-63-34-100-65-167-49-69 17-83 79-160 78-94-1-141-67-119-141 11-37 33-57 16-89Z"/><path class="draw" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s both" d="M117 129C65 98 17 118 31 157c14 38 86 24 119-1M584 395c75-44 144-13 150 42 7 60-66 63-107 28M36 273c39-26 71-39 121-38"/><path class="draw draw-eye" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s both" d="M286 180c-51 1-84 40-83 91 1 57 38 90 83 90 47 0 83-39 82-92-1-52-35-90-82-89Zm145 0c-51 1-84 40-83 91 1 57 38 90 83 90 47 0 83-39 82-92-1-52-35-90-82-89Z"/><path class="eye-pupil" fill="currentColor" stroke="none" d="M292 255c-11 0-18 9-18 21s7 23 18 23 18-11 18-23-7-21-18-21Zm145 0c-11 0-18 9-18 21s7 23 18 23 18-11 18-23-7-21-18-21Z"/><path class="draw" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s both" d="M269 317c29 22 156 24 193-1M161 279c-38-2-61 18-58 43M564 241c31-4 52 11 50 31"/><path class="draw" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .4s both" d="M690 418c7-13 18-18 27-8M704 402c7 14 3 25-11 27M197 474c-6-13-17-18-27-8M184 490c-6-14-2-25 12-27"/></g></symbol><symbol id="perry-eyes" viewBox="0 0 300 180"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M105 42c-39 0-64 25-64 56 0 33 26 51 64 51s63-21 63-53c0-31-25-54-63-54Zm131 0c-39 0-64 25-64 56 0 33 26 51 64 51s63-21 63-53c0-31-25-54-63-54Z"/><g class="eye-dots" fill="currentColor" stroke="none"><circle cx="111" cy="98" r="11"/><circle cx="248" cy="98" r="11"/></g></g></symbol><symbol id="perry-orb" viewBox="0 0 200 200"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="91"/><path d="M70 70c-15 2-24 17-22 35 2 20 13 32 29 31 15-1 24-16 22-36-2-19-13-31-29-30Zm63 0c-15 2-24 17-22 35 2 20 13 32 29 31 15-1 24-16 22-36-2-19-13-31-29-30Z"/></g></symbol></defs></svg>
 <section class="hero">
   <div class="hero-meta shell"><span>STATIC SITE GENERATOR</span><span>EST. 2018 / OPEN SOURCE</span><span>GIT CMS INCLUDED</span></div>
-  <div class="hero-canvas" data-hero>
-    <p class="hero-whisper">a small tool<br />for <em>big ideas</em></p>
-    <h1 aria-label="Plenti"><span>P</span><span>L</span><span>E</span><span>N</span><span>T</span><span>I</span></h1>
-    <svg class="hero-perry" viewBox="0 0 820 540" data-float aria-hidden="true"><use href="#perry-line"></use></svg>
-    <span class="shape shape-square" aria-hidden="true"></span>
-    <span class="shape shape-circle" aria-hidden="true"></span>
-    <span class="shape shape-cross" aria-hidden="true">+</span>
-    <span class="shape shape-line" aria-hidden="true"></span>
-    <span class="hero-side-note" aria-hidden="true">NO BUILD STEP<br />NO HEAVY LIFTING<br />NO NONSENSE</span>
-    <div class="hero-caption"><span>01</span><p>Websites with less machinery<br />and more <em>character.</em></p></div>
-  </div>
-  <div class="hero-bottom shell"><p>Plenti is a fast static site generator with a Git-backed CMS. One little binary for your whole website.</p><a class="enter-link magnetic" href="/docs/quick-start/"><span>Start making</span><b>→</b></a><span class="scroll-cue"><i></i>SCROLL SLOWLY</span></div>
-</section>
-<div class="running-line" aria-label="One binary, zero node_modules, Pico templates, CMS included"><div><span>ONE BINARY <b>@</b> ZERO NODE_MODULES <b>@</b> PICO TEMPLATES <b>@</b> CMS INCLUDED <b>@</b></span><span aria-hidden="true">ONE BINARY <b>@</b> ZERO NODE_MODULES <b>@</b> PICO TEMPLATES <b>@</b> CMS INCLUDED <b>@</b></span></div></div>
-<section class="slow-scene" data-scene>
-  <div class="sticky-scene">
-    <div class="blob blob-a"></div><div class="blob blob-b"></div><div class="blob blob-c"></div>
-    <span class="shape scene-shape scene-shape-square" aria-hidden="true"></span><span class="shape scene-shape scene-shape-circle" aria-hidden="true"></span><span class="shape scene-shape scene-shape-cross" aria-hidden="true">+</span><span class="shape scene-shape scene-shape-line" aria-hidden="true"></span>
-    <div class="scene-grid"><p class="kicker">A QUIETER WAY TO BUILD</p><p class="scene-counter">( 01 — 03 )</p></div>
+  <div class="hero-canvas">
+    <div class="hero-canvas-head shell">
+      <h1>a small tool<br /><em>for big ideas.</em></h1>
+      <p><span>LIVE PREVIEW / BUILT-IN CMS</span>The website is the browser. The editor is the tray beside it. That is the whole machine.</p>
+    </div>
     <div class="scene-stage" aria-hidden="true">
       <div class="browser">
         <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-url">clayandquiet.com</span><span class="browser-state">PUBLISHED</span></div>
@@ -50,9 +36,14 @@ prop env;
         <div class="cms-commit"><span>GIT</span><p>Every save is a commit.<br /><i>a3f92c8 / main</i></p></div>
       </aside>
     </div>
-    <div class="scene-foot"><span>Plenti keeps the tools out of the way.</span><span>EDIT THE WORDS / KEEP THE SITE</span></div>
+    <span class="shape shape-square" aria-hidden="true"></span>
+    <span class="shape shape-circle" aria-hidden="true"></span>
+    <span class="shape shape-cross" aria-hidden="true">+</span>
+    <span class="shape shape-line" aria-hidden="true"></span>
   </div>
+  <div class="hero-bottom shell"><p>Plenti is a fast static site generator with a Git-backed CMS. One little binary for your whole website.</p><a class="enter-link magnetic" href="/docs/quick-start/"><span>Start making</span><b>→</b></a><span class="scroll-cue"><i></i>SCROLL FREELY</span></div>
 </section>
+<div class="running-line" aria-label="One binary, zero node_modules, Pico templates, CMS included"><div><span>ONE BINARY <b>@</b> ZERO NODE_MODULES <b>@</b> PICO TEMPLATES <b>@</b> CMS INCLUDED <b>@</b></span><span aria-hidden="true">ONE BINARY <b>@</b> ZERO NODE_MODULES <b>@</b> PICO TEMPLATES <b>@</b> CMS INCLUDED <b>@</b></span></div></div>
 <section class="editorial shell">
   <div class="editorial-head reveal"><p class="kicker">THE PLENTI PHILOSOPHY</p><svg class="editorial-eyes" data-drift="-55" viewBox="0 0 300 180" aria-hidden="true"><use href="#perry-eyes"></use></svg><div><h2>A WEBSITE<br />SHOULD FEEL<br /><span class="outline">UNCOMMONLY</span><br /><em>light.</em></h2><p class="editorial-lede">No plugin maze. No bundler configuration. No database to babysit. Just content, templates, and a tiny Go binary doing one job well.</p></div></div>
   <div class="ideas">
